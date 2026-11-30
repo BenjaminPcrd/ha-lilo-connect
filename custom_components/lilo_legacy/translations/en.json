@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Lilo Connect",
+        "description": "Enter your Lilo Connect Bluetooth MAC address. Close the Pr\u00eat \u00e0 Pousser app before sending commands.",
+        "data": {
+          "address": "Bluetooth MAC address"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid Bluetooth MAC address."
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "no_options": "No options available."
+    }
+  }
+}

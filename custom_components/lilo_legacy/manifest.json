@@ -1,6 +1,6 @@
 {
   "domain": "lilo_legacy",
-  "name": "Lilo Connect",
+  "name": "Lilo Connect (ancien modèle)",
   "codeowners": [
     "@BenjaminPcrd"
   ],
@@ -9,8 +9,8 @@
     "bluetooth_adapters"
   ],
   "documentation": "https://github.com/BenjaminPcrd/ha-lilo-connect",
-  "iot_class": "local_push",
+  "iot_class": "local_polling",
   "issue_tracker": "https://github.com/BenjaminPcrd/ha-lilo-connect/issues",
   "requirements": [],
-  "version": "0.3.0"
+  "version": "0.4.0"
 }

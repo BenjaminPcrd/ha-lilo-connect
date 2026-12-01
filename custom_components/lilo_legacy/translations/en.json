@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Add a Lilo Connect",
-        "description": "Enter your Lilo Connect Bluetooth MAC address. Close the Pr\u00eat \u00e0 Pousser app before sending commands.",
+        "description": "Enter your Lilo Connect Bluetooth MAC address. Close the Prêt à Pousser app before sending commands.",
         "data": {
           "address": "Bluetooth MAC address"
         }
